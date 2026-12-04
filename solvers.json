@@ -1,9 +1,9 @@
 {
   "z3": {
-    "version": "5.4.1",
+    "version": "5.4.2",
     "platforms": {
-      "linux-x86_64": {"url":"https://github.com/Z3Prover/z3/releases/download/z3-5.4.1/z3-5.4.1-x64-glibc-2.39.zip","sha256":"b548bac48ef2452b4e09ea2945cf4b011d5f43fcf39e4799df268ee7e0769d85","member":"z3-5.4.1-x64-glibc-2.39/bin/z3"},
-      "macos-arm64": {"url":"https://github.com/Z3Prover/z3/releases/download/z3-5.4.1/z3-5.4.1-arm64-osx-13.3.zip","sha256":"a4a878121e81dfc297d027dd0b51dc4f08feb4296d6ecace42bfbc87a29d6d58","member":"z3-5.4.1-arm64-osx-13.3/bin/z3"}
+      "linux-x86_64": {"url":"https://github.com/Z3Prover/z3/releases/download/z3-5.4.2/z3-5.4.2-x64-glibc-2.43.zip","sha256":"e8013a406d87d0f196b10d45a9b3da8001adab56144518c6233023c97e0f5515","member":"z3-5.4.2-x64-glibc-2.43/bin/z3"},
+      "macos-arm64": {"url":"https://github.com/Z3Prover/z3/releases/download/z3-5.4.2/z3-5.4.2-arm64-osx-13.3.zip","sha256":"1254694224ee8547970820df3aabacb95bbbc1f4ba78028c2496a1aaf8ea0279","member":"z3-5.4.2-arm64-osx-13.3/bin/z3"}
     }
   },
   "cvc5": {
@@ -22,10 +22,10 @@
     }
   },
   "bitwuzla": {
-    "version": "0.8.2",
+    "version": "0.11.1",
     "platforms": {
-      "linux-x86_64": {"url":"https://github.com/bitwuzla/bitwuzla/releases/download/0.8.2/Bitwuzla-Linux-x86_64-static.zip","sha256":"aa09f2b45f96695f9f755e8371c1b362915a870cc0f3bc3585ed7e236e088b7b","member":"Bitwuzla-Linux-x86_64-static/bin/bitwuzla"},
-      "macos-arm64": {"url":"https://github.com/bitwuzla/bitwuzla/releases/download/0.8.2/Bitwuzla-macOS-arm64-static.zip","sha256":"c6934038655eb025ddd231dbcefb5be93005fb5d92f522584fa47fa7e2dab5a2","member":"Bitwuzla-macOS-arm64-static/bin/bitwuzla"}
+      "linux-x86_64": {"url":"https://github.com/bitwuzla/bitwuzla/releases/download/0.11.1/Bitwuzla-Linux-x86_64-static.zip","sha256":"d826fd0ea337f30f988657b44ce3e4867fc81f093f54c8b92178093fad3b4cbb","member":"Bitwuzla-Linux-x86_64-static/bin/bitwuzla"},
+      "macos-arm64": {"url":"https://github.com/bitwuzla/bitwuzla/releases/download/0.11.1/Bitwuzla-macOS-arm64-static.zip","sha256":"3fd4d94b30c1bfd0b61a735519b1d4a10af9991c2270424f19d7240085eaf4de","member":"Bitwuzla-macOS-arm64-static/bin/bitwuzla"}
     }
   }
 }
